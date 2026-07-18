@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 👨🏻‍💻 About Me:
 Hi, I'm Vansh 👋<br><br>🎓 B.Tech CSE Student<br>☕ Passionate about Java Backend Development<br>🔐 Exploring Application Security (AppSec)<br>🚀 Building clean, secure, and scalable backend applications<br>🌱 Currently learning Spring Boot, REST APIs, Secure Coding & OWASP Top 10<br>💡 Interested in Backend Architecture, API Security & System Design<br>🛠️ Turning ideas into real-world projects and continuously improving my skills
 
 
